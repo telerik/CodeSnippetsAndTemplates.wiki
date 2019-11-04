@@ -1,0 +1,6 @@
+1. [Home](./)
+1. [Getting Started](./Getting-Started)
+   * [Installation](./Getting-Started#installation)
+   * [Usage](./Getting-Started#usage)
+1. [Controls](./Controls)
+   * [RadGrid](./RadGrid)
